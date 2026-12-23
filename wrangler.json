@@ -1,13 +1,13 @@
 {
   "name": "mcp-client2",
   "main": "src/server.ts",
-  "compatibility_date": "2025-03-14",
+  "compatibility_date": "2026-12-23",
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
     "directory": "dist/client"
   },
   "vars": {
-    "HOST": "<PLACEHOLDER_HOST>"
+    "HOST": "https://theclient.roasttid.com"
   },
   "durable_objects": {
     "bindings": [
